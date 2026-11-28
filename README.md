@@ -1,3 +1,19 @@
+⚠️ PX5 ZAR Helper™ — Temporarily Discontinued
+
+PX5 ZAR Helper™ is being reworked and will be unavailable for now.
+
+In the meantime, you can use ZArchive directly:
+
+1. Download ZArchive from the "official GitHub repository" (https://github.com/Exzap/ZArchive).
+2. Drag and drop your game folder directly onto "zarchive.exe" to create your ".zar" archive.
+
+No PX5 ZAR Helper required.
+
+— MEH Studio™
+
+_____________________________
+
+
 # PX5 ZAR Helper™
 
 Create compressed ZAR archives of game folders with PX5 ZAR Helper™ and ZArchive. Choose your output location and save space with game-dependent compression results.
